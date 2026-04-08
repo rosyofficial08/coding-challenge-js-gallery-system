@@ -1,0 +1,54 @@
+
+.image-container{
+    display: flex;
+    gap: 5px;
+    width: 90vw;
+    height: 100vh;
+}
+
+.panel{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    border-radius: 50px;
+    color: #fff;
+    cursor: pointer;
+    flex: 0.10;
+    position: relative;
+    transition: flex 0.5s ease-in;
+}
+
+.panel.active{
+    flex: 5px;
+   }
+
+.panel h5{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 8px;
+    border-radius: 12px;
+}
+
+.panel.active h5{
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    }
+
+    /* media query */
+
+    @media (max-width:480px) {
+    .image-container {
+        flex-direction: column;
+        width: 95vw;
+        height: 100vh;
+
+    }
+
+    .panel {
+        width: 100%;
+    }
+}
